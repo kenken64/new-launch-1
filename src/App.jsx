@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import LocationMap from "./LocationMap";
 import {
   ArrowRight,
   BedDouble,
@@ -276,20 +277,8 @@ function App() {
             <h2>Connected to work, schools, retail, and weekend green.</h2>
           </div>
           <div className="location-layout">
-            <div className="map-panel" aria-label="Illustrative location map">
-              <div className="map-grid" />
-              <span className="pin pin-home">
-                <Building2 size={20} />
-              </span>
-              <span className="pin pin-train">
-                <TrainFront size={20} />
-              </span>
-              <span className="pin pin-park">
-                <Leaf size={20} />
-              </span>
-              <span className="pin pin-market">
-                <Landmark size={20} />
-              </span>
+            <div className="map-panel" aria-label="Location map">
+              <LocationMap />
             </div>
             <div className="connectivity-list">
               {[

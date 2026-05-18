@@ -474,6 +474,17 @@ h3 {
     #edf4ed;
 }
 
+.map-fallback {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  min-height: 520px;
+  padding: 24px;
+  text-align: center;
+  color: var(--ink, #18211d);
+  font-size: 14px;
+}
+
 .map-grid {
   position: absolute;
   inset: 0;
